@@ -14,10 +14,13 @@
  *    the listing is confirmed (see the action list in the docs).
  *
  * 🔴 These are OUTBOUND links from our site. They do not build our authority;
- * the value is the directory's link back to us. Every entry is `nofollow` so we
- * do not pass PageRank to a low-value directory. Keeping 21 outbound links in a
- * global footer is a reciprocal-link footprint — acceptable alongside real
- * listings, but do not add more without a listing or a good reason.
+ * the value is the directory's link back to us. Every entry is `nofollow` by
+ * default so we do not pass PageRank to a low-value directory — with one
+ * exception: CurlShip's free listing only turns dofollow if our backlink is
+ * NOT marked nofollow/ugc/sponsored, so its entry is `nofollow: false` (see
+ * the comment on that entry). Keeping 21 outbound links in a global footer
+ * is a reciprocal-link footprint — acceptable alongside real listings, but
+ * do not add more without a listing or a good reason.
  *
  * Rules for upgrading a text link to a badge:
  * 1. The `href` must point at OUR listing page, not their homepage.
@@ -45,8 +48,10 @@ export type DirectoryListing = {
   /** Text for a badge-less entry. Never claims an unverified endorsement. */
   textLabel?: string;
   /**
-   * All footer directory links are nofollow: our outbound link should not pass
-   * PageRank to a directory, even where the swap earns us a dofollow back.
+   * Footer directory links are nofollow by default: our outbound link should
+   * not pass PageRank to a directory, even where the swap earns us a dofollow
+   * back. One exception: CurlShip (`nofollow: false`) — its free listing only
+   * turns dofollow if our backlink is NOT marked nofollow/ugc/sponsored.
    */
   nofollow: boolean;
 };
@@ -165,6 +170,44 @@ export const DIRECTORY_LISTINGS: DirectoryListing[] = [
       height: 54,
       displayHeight: 34,
     },
+    nofollow: true,
+  },
+  // CurlShip listing verified live at https://curlship.com/l/12553 (FREE).
+  // CurlShip's terms require the backlink NOT be marked nofollow/ugc/
+  // sponsored for the free listing to turn dofollow, so this is the one
+  // exception to the nofollow rule above: nofollow: false renders
+  // rel="noopener" only.
+  {
+    name: "CurlShip",
+    href: "https://curlship.com/l/12553",
+    badge: {
+      src: "https://curlship.com/badge",
+      width: 120,
+      height: 20,
+      displayHeight: 20,
+    },
+    nofollow: false,
+  },
+  // Tool List has no official badge image; its verifier accepts any link to
+  // the directory domain in raw/server-rendered HTML. The reserved listing
+  // URL 404s until the directory re-crawls and finds the backlink — expected,
+  // same pattern as the TheSaaSDir farm entries above.
+  {
+    name: "Tool List",
+    href: "https://tool-list.dev/mobile/moonpage",
+    badge: null,
+    textLabel: "Tool List",
+    nofollow: true,
+  },
+  // Sky Launch has no official badge image; its verifier accepts any link to
+  // the directory domain in raw/server-rendered HTML. The reserved listing
+  // URL 404s until the directory re-crawls and finds the backlink — expected,
+  // same pattern as the TheSaaSDir farm entries above.
+  {
+    name: "Sky Launch",
+    href: "https://skylaun.ch/education/moonpage",
+    badge: null,
+    textLabel: "Sky Launch",
     nofollow: true,
   },
 

@@ -214,6 +214,37 @@ export function Footer() {
             </ul>
           </div>
         )}
+
+        {/* Sister products by the same studio. */}
+        <div className="mt-8 border-t border-white/10 pt-6 sm:mt-10 sm:pt-8">
+          <p className="text-xs font-semibold text-night-ink">
+            More from us
+          </p>
+          <ul className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-3">
+            <li>
+              <a href="https://murdermysteryai.com/" target="_blank" rel="noopener">
+                <span className="text-xs text-night-muted underline decoration-white/25 underline-offset-2 hover:text-white sm:text-sm">
+                  Missing Witness — free online murder mystery games
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="https://viralbean.com/" target="_blank" rel="noopener">
+                <span className="text-xs text-night-muted underline decoration-white/25 underline-offset-2 hover:text-white sm:text-sm">
+                  ViralBean — viral videos for your brand, made by AI
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href="https://whatyouinherit.com/" target="_blank" rel="noopener">
+                <span className="text-xs text-night-muted underline decoration-white/25 underline-offset-2 hover:text-white sm:text-sm">
+                  What You Inherit — inherited disease risk from family history
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
       </div>
     </footer>
   );

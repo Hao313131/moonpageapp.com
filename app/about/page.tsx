@@ -128,6 +128,7 @@ export default function AboutPage() {
             </section>
           ))}
 
+
           <section className="mt-10 border-t border-wood/20 pt-6 sm:mt-12 sm:pt-8">
             <h2 className="font-display text-base font-semibold text-ink sm:text-lg">
               Get in touch

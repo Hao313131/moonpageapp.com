@@ -22,6 +22,21 @@ fully static site and deployed to GitHub Pages.
 - `/privacy`, `/privacy-choices`, `/terms`, `/support` — legal & support,
   ported verbatim from the `moonpage-legal` repo
 
+## Listed on
+
+MoonPage is listed in these directories, linked from the footer
+(see `lib/directoryListings.ts` for the full list and the badge rules):
+
+- [CurlShip](https://curlship.com/l/12553)
+- [Tool List](https://tool-list.dev/mobile/moonpage)
+- [Sky Launch](https://skylaun.ch/education/moonpage)
+
+## More from us
+
+- [Missing Witness](https://murdermysteryai.com/) — free online murder mystery games
+- [ViralBean](https://viralbean.com/) — viral videos for your brand, made by AI
+- [What You Inherit](https://whatyouinherit.com/) — inherited disease risk from family history
+
 ## Tech stack
 
 - Next.js `output: "export"` — `npm run build` writes a fully static site into

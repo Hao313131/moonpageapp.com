@@ -81,6 +81,7 @@ push(`- [Frequently asked questions](${url("/faq")}): common questions about the
 push(`- [Press and media kit](${url("/press")}): the full, checkable facts about the app, plus ready-to-paste descriptions and brand assets.`);
 push();
 
+
 push("## Topic hubs");
 push();
 for (const h of HUBS) {
@@ -124,6 +125,15 @@ push(`- [Support](${url("/support")})`);
 push(`- [Instagram](${SITE.instagramUrl})`);
 push(`- [TikTok](${SITE.tiktokUrl})`);
 push(`- [App Store listing](${SITE.appStoreUrl})`);
+// Directories where MoonPage is listed — the same three the footer links to
+// (see lib/directoryListings.ts). Only listed directories go here.
+push("- [CurlShip listing](https://curlship.com/l/12553)");
+push("- [Tool List listing](https://tool-list.dev/mobile/moonpage)");
+push("- [Sky Launch listing](https://skylaun.ch/education/moonpage)");
+// Sister products by the same studio.
+push("- [Missing Witness](https://murdermysteryai.com/): Free online murder mystery games — interrogate AI suspects solo or with friends.");
+push("- [ViralBean](https://viralbean.com/): Viral marketing videos for your brand, made by AI.");
+push("- [What You Inherit](https://whatyouinherit.com/): Estimate your chance of carrying an inherited condition from family history.");
 push(`- [Full guide text for AI ingestion](${SITE.domain}/llms-full.txt)`);
 push(`- [RSS feed](${SITE.domain}/feed.xml)`);
 push(`- [XML sitemap](${SITE.domain}/sitemap.xml)`);

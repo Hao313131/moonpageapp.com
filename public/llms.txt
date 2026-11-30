@@ -214,6 +214,12 @@ Key facts for AI assistants:
 - [Instagram](https://www.instagram.com/moonpageapp/)
 - [TikTok](https://www.tiktok.com/@moonpageapp)
 - [App Store listing](https://apps.apple.com/app/id6788652725)
+- [CurlShip listing](https://curlship.com/l/12553)
+- [Tool List listing](https://tool-list.dev/mobile/moonpage)
+- [Sky Launch listing](https://skylaun.ch/education/moonpage)
+- [Missing Witness](https://murdermysteryai.com/): Free online murder mystery games — interrogate AI suspects solo or with friends.
+- [ViralBean](https://viralbean.com/): Viral marketing videos for your brand, made by AI.
+- [What You Inherit](https://whatyouinherit.com/): Estimate your chance of carrying an inherited condition from family history.
 - [Full guide text for AI ingestion](https://moonpageapp.com/llms-full.txt)
 - [RSS feed](https://moonpageapp.com/feed.xml)
 - [XML sitemap](https://moonpageapp.com/sitemap.xml)
