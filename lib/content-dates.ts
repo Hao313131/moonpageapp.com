@@ -5,7 +5,7 @@
  * than claiming a date it can't support.
  */
 export const ROUTE_DATES: Record<string, string> = {
-  "": "2026-11-11",
+  "": "2026-11-25",
   "/bedtime-stories": "2026-11-01",
   "/toddler-bedtime-stories": "2026-09-20",
   "/preschool-bedtime-stories": "2026-09-20",
@@ -18,7 +18,7 @@ export const ROUTE_DATES: Record<string, string> = {
   "/stories": "2026-10-14",
   "/collections": "2026-09-29",
   "/faq": "2026-09-18",
-  "/guides": "2026-09-29",
+  "/guides": "2026-11-25",
   "/privacy": "2026-07-28",
   "/privacy-choices": "2026-08-18",
   "/terms": "2026-07-24",

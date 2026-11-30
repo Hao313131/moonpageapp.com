@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { BrandMark } from "./BrandMark";
 import { SubscribeCluster } from "./EmailSubscribe";
+import { DIRECTORY_LISTINGS } from "@/lib/directoryListings";
 import { HUBS } from "@/lib/hubs";
 import { SITE } from "@/lib/site";
 
@@ -171,6 +172,44 @@ export function Footer() {
             </ul>
           </nav>
         </div>
+
+        {/* Directory badges. Renders nothing until lib/directoryListings.ts has
+            a verified entry — an empty list must not leave a stray heading or
+            padding behind on 176 pages. See that file for the inclusion rules. */}
+        {DIRECTORY_LISTINGS.length > 0 && (
+          <div className="mt-8 border-t border-white/10 pt-6 sm:mt-10 sm:pt-8">
+            <ul className="flex flex-wrap items-center gap-x-4 gap-y-3">
+              {DIRECTORY_LISTINGS.map((d) => (
+                <li key={d.href}>
+                  <a
+                    href={d.href}
+                    target="_blank"
+                    rel={d.nofollow ? "nofollow noopener" : "noopener"}
+                  >
+                    {d.badge ? (
+                      // Remote SVG/PNG at its own aspect ratio. The footer is
+                      // dark, so a badge with a light background needs no plate.
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img
+                        src={d.badge.src}
+                        alt={`Listed on ${d.name}`}
+                        width={d.badge.width}
+                        height={d.badge.height}
+                        style={{ height: d.badge.displayHeight, width: "auto" }}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    ) : (
+                      <span className="text-xs text-night-muted underline decoration-white/25 underline-offset-2 hover:text-white sm:text-sm">
+                        {`Listed on ${d.name}`}
+                      </span>
+                    )}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
     </footer>
   );
