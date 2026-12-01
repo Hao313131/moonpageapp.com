@@ -139,7 +139,7 @@ export const DIRECTORY_LISTINGS: DirectoryListing[] = [
   // the contract they gave us, so we follow it exactly.
   {
     name: "Twelve Tools",
-    href: "https://twelve.tools/",
+    href: "https://twelve.tools/moonpageapp",
     badge: {
       // Dark artwork on the night footer. Twelve Tools offers four variants;
       // badge2-dark.svg is the one that keeps legible contrast here.
