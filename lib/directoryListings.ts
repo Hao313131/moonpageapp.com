@@ -243,11 +243,18 @@ export const DIRECTORY_LISTINGS: DirectoryListing[] = [
     textLabel: "Findly.tools",
     nofollow: true,
   },
+  // OnTopList listing submitted 2026-12-01 (Parenting category). Their free
+  // review starts once this exact badge — with the listing-specific id — is
+  // live on our site, so upgrade the neutral link to the official badge.
   {
     name: "OnTopList",
-    href: "https://www.ontoplist.com/",
-    badge: null,
-    textLabel: "OnTopList",
+    href: "https://www.ontoplist.com/best-parenting-blogs/",
+    badge: {
+      src: "https://www.ontoplist.com/images/ontoplist31.png?id=6b0e4b063e96e",
+      width: 115,
+      height: 30,
+      displayHeight: 30,
+    },
     nofollow: true,
   },
   {
