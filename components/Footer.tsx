@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { BrandMark } from "./BrandMark";
 import { SubscribeCluster } from "./EmailSubscribe";
-import { DIRECTORY_LISTINGS } from "@/lib/directoryListings";
 import { HUBS } from "@/lib/hubs";
 import { SITE } from "@/lib/site";
 
@@ -171,78 +170,6 @@ export function Footer() {
               </li>
             </ul>
           </nav>
-        </div>
-
-        {/* Directory badges and plain links. See lib/directoryListings.ts for
-            the gate: only verified or badge-swap listings get artwork; entries
-            without a confirmed listing render as neutral text, never as a
-            "Featured on" endorsement we cannot back up. */}
-        {DIRECTORY_LISTINGS.length > 0 && (
-          <div className="mt-8 border-t border-white/10 pt-6 sm:mt-10 sm:pt-8">
-            <p className="text-xs font-semibold text-night-ink">
-              Find MoonPage on
-            </p>
-            <ul className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-3">
-              {DIRECTORY_LISTINGS.map((d) => (
-                <li key={d.href}>
-                  <a
-                    href={d.href}
-                    target="_blank"
-                    rel={d.nofollow ? "nofollow noopener" : "noopener"}
-                  >
-                    {d.badge ? (
-                      // Remote SVG/PNG at its own aspect ratio. The footer is
-                      // dark, so a badge with a light background needs no plate.
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img
-                        src={d.badge.src}
-                        alt={d.name}
-                        width={d.badge.width}
-                        height={d.badge.height}
-                        style={{ height: d.badge.displayHeight, width: "auto" }}
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    ) : (
-                      <span className="text-xs text-night-muted underline decoration-white/25 underline-offset-2 hover:text-white sm:text-sm">
-                        {d.textLabel ?? d.name}
-                      </span>
-                    )}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
-
-        {/* Sister products by the same studio. */}
-        <div className="mt-8 border-t border-white/10 pt-6 sm:mt-10 sm:pt-8">
-          <p className="text-xs font-semibold text-night-ink">
-            More from us
-          </p>
-          <ul className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-3">
-            <li>
-              <a href="https://murdermysteryai.com/" target="_blank" rel="noopener">
-                <span className="text-xs text-night-muted underline decoration-white/25 underline-offset-2 hover:text-white sm:text-sm">
-                  Missing Witness — free online murder mystery games
-                </span>
-              </a>
-            </li>
-            <li>
-              <a href="https://viralbean.com/" target="_blank" rel="noopener">
-                <span className="text-xs text-night-muted underline decoration-white/25 underline-offset-2 hover:text-white sm:text-sm">
-                  ViralBean — viral videos for your brand, made by AI
-                </span>
-              </a>
-            </li>
-            <li>
-              <a href="https://whatyouinherit.com/" target="_blank" rel="noopener">
-                <span className="text-xs text-night-muted underline decoration-white/25 underline-offset-2 hover:text-white sm:text-sm">
-                  What You Inherit — inherited disease risk from family history
-                </span>
-              </a>
-            </li>
-          </ul>
         </div>
 
       </div>
